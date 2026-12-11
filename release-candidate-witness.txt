@@ -1,0 +1,3 @@
+Synthetic release witness
+Asset pub-00-witness.txt
+SHA-256 30a3aa746ac6fdddf122a6b0585c0c177c2445e0526031a6d4b48afccc2ba65d
