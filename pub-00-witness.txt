@@ -1,0 +1,3 @@
+Geloma PUB-00 sandbox witness.
+Case: Homebrew tap.
+Synthetic fixture only.
